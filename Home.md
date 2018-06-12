@@ -24,5 +24,23 @@ After selection:
 2. Create Bootstrap mockup
 ![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP2/Documentation/bootstrap1.jpg?raw=true)
 
+## ICP 3 [source](https://github.com/jbvx8/CSEE5590/Web/ICP3/Source) | [screenshots](https://github.com/jbvx8/CSEE5590/ICP3/Documentation)
+
+1. Color picker - show color when hovered or clicked: <br><br>
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP3/Documentation/color-click.jpg?raw=true)
+<br><br>
+
+Color picker - added 'black' to favorites; color is added to array on right, color is cleared and focus back on box <br><br>
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP3/Documentation/color-add.jpg?raw=true)
+<br><br>
+
+2. Github user search <br><br>
+User found ('jbvx8'):
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP3/Documentation/github-user.jpg?raw=true)
+<br><br>
+User not found (you do not need to refresh the page):
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP3/Documentation/github-user-not-found.jpg?raw=true)
+<br><br>
+
 
 
