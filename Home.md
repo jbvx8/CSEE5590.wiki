@@ -42,5 +42,38 @@ User not found (you do not need to refresh the page):
 ![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP3/Documentation/github-user-not-found.jpg?raw=true)
 <br><br>
 
+## ICP 4 [source](https://github.com/jbvx8/CSEE5590/Web/ICP4/Source) | [screenshots](https://github.com/jbvx8/CSEE5590/ICP4/Documentation)
+
+1. Todo list <br><br>
+
+Todo list with one entry added, shows total pending and completed:
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP4/Documentation/todo-1.jpg?raw=true)
+<br><br>
+Todo list with three entries, numbered with total pending; the trash button slides over to reveal the complete button:
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP4/Documentation/todo-3.jpg?raw=true)
+<br><br>
+Todo list with completed item, total done and pending is updated:
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP4/Documentation/todo-completed.jpg?raw=true)
+<br><br>
+Todo list with toggled item (item unchecked), total and pending updated:
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP4/Documentation/todo-toggle-complete.jpg?raw=true)
+<br><br>
+Todo list with deleted item:
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP4/Documentation/todo-deleted.jpg?raw=true)
+<br><br>
+
+2. Calculator <br><br>
+
+Blank calculator:
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP4/Documentation/calculator-blank.jpg?raw=true)
+<br><br>
+Showing expression as the buttons are pressed:
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP4/Documentation/calculator-expression.jpg?raw=true)
+<br><br>
+Showing answer after "=" button is pressed:
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP4/Documentation/calculator-answer.jpg?raw=true)
+<br><br>
+
+
 
 
