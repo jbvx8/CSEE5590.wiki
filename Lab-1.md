@@ -1,1 +1,1 @@
-# Lab 1: Course Registration Website
+# Course Registration Website
