@@ -18,23 +18,23 @@ Application is for UMKC students who wants to register for a courses. User will 
 **Steps**  
 
 Course registration application takes you to selection page, where user can search for a class. Web page has following filtering options:  
-
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/lab0.JPG?raw=true)
 1. Course Career
  * undergraduate 
  * graduate
-
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/lab1.png?raw=true)
 2. Subject
  * Anthropology
  * Biology
  * Computer Science
  * History
  * Mathematics
-
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/lab2.png?raw=true)
 3. Semester
  * Summer 2018
  * Fall 2018
  * Spring 2019
-
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/lab3.png?raw=true)
 After required fields are selected and search button is clicked user will be presented with list of available course which will lay under requirements. Each course will have information relevant information such as:
 
 * Name of the course
@@ -50,25 +50,26 @@ If user wants to change searching criterias Web Application has “New Search”
 
 Output example when course career selected as: Undergraduate, Subject: Biology and Semester: 2018 Summer:	
 
-
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/lab4.JPG?raw=true)
 
 Output example when course career selected as: Undergraduate, Subject: Computer Science and Semester: 2018 Fall:
 
-
-
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/lab5.JPG?raw=true)
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/lab6.JPG?raw=true)
 Output example when course career selected as: Graduate, Subject: Mathematics and Semester: 2019 Spring:
 
-
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/lab7.JPG?raw=true)
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/lab8.JPG?raw=true)
 
 User can click either on Course number or an image in order to see more information regarding a course which will have information about total and available seats, also number of already enrolled students will be visible for the user. Enroll button is presented as well. If students decides to register for class “Enroll” button needs to be clicked which will output a message saying enrollment was successful and number of seats will be reflected dynamically. 
-
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/lab9.JPG?raw=true)
 
 Example of a message which shows us that registration for a course was successfully done:
 
-
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/lab10.JPG?raw=true)
 
 After getting a message about successful enrollment number of available seats will be changed and enrolled number of students will be updated:
-
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/lab11.JPG?raw=true)
 
 If course was selected by mistake or user wants to go back to list of courses - there is a “Back” button available to do that. 
 
@@ -85,22 +86,23 @@ _HTML_
 
 _Index.html_ pages defines welcome page which give an option to make a selection for course search. Added UMKC logo using `<img>` tag. Defined classes for `<div>` to make content of the page more user friendly. There are three selectors with multiple choice options in them. `<Select>` is bind to a CSS class. “Search” button calls `search()` method on click from JS.    
 
-
-
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/lab12.JPG?raw=true)
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/lab13.JPG?raw=true)
 _Result.html_ page shows list of classes which met search criteria. `ReadArray()` method is automatically called on page load which displays results of the page in `<body>`. At the top page shows search terms also there is a `<button>` “New Search” which takes a user to index.html page. 
 
-
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/lab14.JPG?raw=true)
 
 
 _Enroll.html_ page displays more information about selected class. `Enroll()` method is called when `<body>` of the page is loaded. Also using defined classes in CSS to make page more user friendly. 
 
-
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/LAB15.JPG?raw=true)
 
 
 _CSS_
  
-_Style.css_ pages defines content of the page. Classes, IDs, header and body’s design is specified in following code. Setting colors, margin values, background color, padding, text - align, border radius and etc. for different sections of the page. 
-
+_Style.css_ pages defines content of the page. Classes, IDs, header and body’s design is specified in following code. Setting colors, margin values, background color, padding, text - align, border radius and etc. for different sections of the page.   
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/lab16.JPG?raw=true)    
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/lab17.JPG?raw=true)  
    
 _JAVASCRIPT_
 
@@ -121,24 +123,31 @@ _Script.js_ class helps our application to be interactive. Defining Course funct
 * Reviews
 * Logo   
 
-Created several classes and defined parameters by creating new “Course” object. 
+Created several classes and defined parameters by creating new “Course” object.   
 
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/Lab18.JPG?raw=true)  
 
+`Search()` method performs a search of a course from a given array by getting career, subject and semester values which were picked by user. String results into “results” variable and saving it by invoking `sessionStorage.SetItem` method. Results are presented in results.html page which is done by redirecting a user from index.html to results.html page using `window.location` method.  
+ 
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/lab19.JPG?raw=true)  
 
-`Search()` method performs a search of a course from a given array by getting career, subject and semester values which were picked by user. String results into “results” variable and saving it by invoking `sessionStorage.SetItem` method. Results are presented in results.html page which is done by redirecting a user from index.html to results.html page using `window.location` method. 
+`getResults()` function loops through array of courses and returns courses with matching criteria.  
+ 
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/lab20.JPG?raw=true)  
 
-`getResults()` function loops through array of courses and returns courses with matching criteria. 
+`readArray()` function gets all values from array of courses and outputs in into table view. Called when body of html page is loaded.  
+ 
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/lab21.JPG?raw=true)  
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/Lab22.JPG?raw=true)  
 
-`readArray()` function gets all values from array of courses and outputs in into table view. Called when body of html page is loaded. 
+`gotoenroll()` function is called when Number or Image of a course is selected. Saves course object using `sessionStrorage.setItem` and redirects a user to “enroll.html” page.  
+ 
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/Lab23.JPG?raw=true)  
 
+`enroll()` function is responsible for outputting information about selected course in a table view and gives an ability to enroll for class. If `Enroll` button is clicked number of enrolled students and number of available seats are reflected dynamically. If registration was successful `alert `is displayed saying that user was enrolled for course.   
 
-`gotoenroll()` function is called when Number or Image of a course is selected. Saves course object using `sessionStrorage.setItem` and redirects a user to “enroll.html” page. 
-
-
-`enroll()` function is responsible for outputting information about selected course in a table view and gives an ability to enroll for class. If `Enroll` button is clicked number of enrolled students and number of available seats are reflected dynamically. If registration was successful `alert `is displayed saying that user was enrolled for course. 
-
-
-
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/lab24.JPG?raw=true)  
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/Lab1/Documentation/lab25.JPG?raw=true)  
 
 
 **Configuration**
