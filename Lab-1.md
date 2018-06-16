@@ -1,9 +1,9 @@
-# Course Registration Website
 # CSEE5590/CS490 APS  
 ## Programming for Web/Cloud/Mobile Applications  
 
 ### Lab Assignment 1  
-### Course Registration App 
+### Course Registration Website
+[source](https://github.com/jbvx8/CSEE5590/tree/master/Web/Lab1/Source/Lab1) | [screenshots](https://github.com/jbvx8/CSEE5590/tree/master/Web/Lab1/Documentation)
 ***
 
  
