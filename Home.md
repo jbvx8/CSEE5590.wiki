@@ -86,6 +86,16 @@ Searching for pizza in Chicago
 Changing request to tacos updates the page without reloading
 ![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP5/Documentation/4square2.jpg?raw=true)<br><br>
 
+### 2. Translate API
+Entering text and language
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP5/Documentation/Translate1.jpg?raw=true)<br><br>
+
+After pressing Translate button, the translation is displayed
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP5/Documentation/Translate2.jpg?raw=true)<br><br>
+
+A new language output can be displayed without updating the page
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP5/Documentation/Translate3.jpg?raw=true)<br><br>
+
 
 
 
