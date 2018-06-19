@@ -1,6 +1,6 @@
 # Welcome to the CSEE5590 wiki!
 
-## ICP 1 [source](https://github.com/jbvx8/CSEE5590/tree/master/Web/ICP1/Source) | [screenshots](https://github.com/jbvx8/CSEE5590/tree/master/ICP1/Documentation)
+## ICP 1 [source](https://github.com/jbvx8/CSEE5590/tree/master/Web/ICP1/Source) | [screenshots](https://github.com/jbvx8/CSEE5590/tree/master/Web/ICP1/Documentation)
 
 ### 1. Create a github repository <br><br>
 Creating the repository with github desktop:
@@ -12,7 +12,7 @@ The remote repository on the github website:
 ### 2. Create Google mockup <br><br>
 ![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP1/Documentation/ipc1-part2.png?raw=true)
 
-## ICP 2 [source](https://github.com/jbvx8/CSEE5590/tree/master/Web/ICP2/Source) | [screenshots](https://github.com/jbvx8/CSEE5590/tree/master/ICP2/Documentation)
+## ICP 2 [source](https://github.com/jbvx8/CSEE5590/tree/master/Web/ICP2/Source) | [screenshots](https://github.com/jbvx8/CSEE5590/tree/master/Web/ICP2/Documentation)
 
 ### 1. Create a Rock, Paper, Scissors game <br><br>
 When the page first loads:
@@ -24,7 +24,7 @@ After selection:
 ### 2. Create Bootstrap mockup
 ![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP2/Documentation/bootstrap1.jpg?raw=true)
 
-## ICP 3 [source](https://github.com/jbvx8/CSEE5590/tree/master/Web/ICP3/Source) | [screenshots](https://github.com/jbvx8/CSEE5590/tree/master/ICP3/Documentation)
+## ICP 3 [source](https://github.com/jbvx8/CSEE5590/tree/master/Web/ICP3/Source) | [screenshots](https://github.com/jbvx8/CSEE5590/tree/master/Web/ICP3/Documentation)
 
 ### 1. Color picker - show color when hovered or clicked: <br><br>
 ![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP3/Documentation/color-click.jpg?raw=true)
@@ -42,7 +42,7 @@ User not found (you do not need to refresh the page):
 ![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP3/Documentation/github-user-not-found.jpg?raw=true)
 <br><br>
 
-## ICP 4 [source](https://github.com/jbvx8/CSEE5590/tree/master/Web/ICP4/Source) | [screenshots](https://github.com/jbvx8/CSEE5590/tree/master/ICP4/Documentation)
+## ICP 4 [source](https://github.com/jbvx8/CSEE5590/tree/master/Web/ICP4/Source) | [screenshots](https://github.com/jbvx8/CSEE5590/tree/master/Web/ICP4/Documentation)
 
 ### 1. Todo list <br><br>
 
@@ -77,7 +77,7 @@ Showing answer after "=" button is pressed:
 ![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP4/Documentation/calculator-answer.jpg?raw=true)
 <br><br>
 
-## ICP 5 [source](https://github.com/jbvx8/CSEE5590/tree/master/Web/ICP5/Source) | [screenshots](https://github.com/jbvx8/CSEE5590/tree/master/ICP5/Documentation)
+## ICP 5 [source](https://github.com/jbvx8/CSEE5590/tree/master/Web/ICP5/Source) | [screenshots](https://github.com/jbvx8/CSEE5590/tree/master/Web/ICP5/Documentation)
 
 ### 1. Foursquare API
 Searching for pizza in Chicago
