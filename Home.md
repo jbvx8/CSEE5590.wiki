@@ -96,6 +96,40 @@ After pressing Translate button, the translation is displayed
 A new language output can be displayed without updating the page
 ![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP5/Documentation/Translate3.jpg?raw=true)<br><br>
 
+## ICP 6 [source](https://github.com/jbvx8/CSEE5590/tree/master/Web/ICP6/Source) | [screenshots](https://github.com/jbvx8/CSEE5590/tree/master/Web/ICP6/Documentation)
+
+### 1. Tree visualization with D3.js
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP6/Documentation/tree1.jpg?raw=true)<br><br>
+
+Zoom
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP6/Documentation/tree2_zoom.jpg?raw=true)<br><br>
+
+Collapse nodes
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP6/Documentation/tree3_collapse.jpg?raw=true)<br><br>
+
+Drag and drop - Yale now part of University of Missouri System!
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP6/Documentation/tree4_dragNDrop.jpg?raw=true)<br><br>
+
+## 2. Mongo DB CRUD
+
+Created collection "Student" in db "csee5590"
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP6/Documentation/mongo_createCollection.jpg?raw=true)<br><br>
+
+Inserted students<br>
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP6/Documentation/mongo_insert.jpg?raw=true)<br><br>
+
+Update student's name to "Minnie" where address starts with "S" -- before:<br>
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP6/Documentation/mongo_update1.jpg?raw=true)<br>
+"Richard" changed to "Minnie" -- after:<br>
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP6/Documentation/mongo_update2.jpg?raw=true)<br><br>
+
+Delete a student with certain address<br>
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP6/Documentation/mongo_delete1.jpg?raw=true)<br>
+14 records becomes 13<br>
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP6/Documentation/mongo_delete2.jpg?raw=true)<br><br>
+
+
+
 
 
 
