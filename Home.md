@@ -128,6 +128,8 @@ Delete a student with certain address<br>
 14 records becomes 13<br>
 ![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP6/Documentation/mongo_delete2.jpg?raw=true)<br><br>
 
+## ICP 7 [source](https://github.com/jbvx8/CSEE5590/tree/master/Web/ICP7/Source) | [screenshots](https://github.com/jbvx8/CSEE5590/tree/master/Web/ICP7/Documentation)
+
 
 
 
