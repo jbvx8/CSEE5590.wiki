@@ -130,6 +130,20 @@ Delete a student with certain address<br>
 
 ## ICP 7 [source](https://github.com/jbvx8/CSEE5590/tree/master/Web/ICP7/Source) | [screenshots](https://github.com/jbvx8/CSEE5590/tree/master/Web/ICP7/Documentation)
 
+### 1. Add Update functionality
+Before, showing two added records<br>
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP7/Documentation/home1.jpg?raw=true) <br><br>
+
+After update, an alert is shown<br>
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP7/Documentation/updated.jpg?raw=true)<br><br>
+
+### 2. Delete functionality
+After delete, an alert is shown <br>
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP7/Documentation/deleted.jpg?raw=true) <br><br>
+
+The final results screen, you can see the updated name and that the deleted record is gone:<br>
+![](https://github.com/jbvx8/CSEE5590/blob/master/Web/ICP7/Documentation/final.jpg?raw=true)<br><br>
+
 
 
 
