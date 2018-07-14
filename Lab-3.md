@@ -3,11 +3,21 @@
 The purpose of this project was to create a Mobile application for Android using Android Studio which should be able to fetch data from API and parse a JSON response using Async Task and output data in different view and layouts.
 
 ### Registration Activity
+User has ability to register if they do not have Username and Password. When Sign Up button is clicked registration page open where user can fill out required fields in order to login into application. Alert will be displayed if registration was successful.  
+![](https://github.com/jbvx8/CSEE5590/blob/master/Mobile/Lab3/Documentation/IMG_8605.PNG?raw=true)    
+![](https://github.com/jbvx8/CSEE5590/blob/master/Mobile/Lab3/Documentation/IMG_8603.PNG?raw=true)    
+![](https://github.com/jbvx8/CSEE5590/blob/master/Mobile/Lab3/Documentation/IMG_8606.PNG?raw=true)    
 
 ### Login Activity
+If user is already signed in he can user username and password to login into application, when login button is clicked application perform validation on credentials.  
+![](https://github.com/jbvx8/CSEE5590/blob/master/Mobile/Lab3/Documentation/IMG_8605.PNG?raw=true)    
+![](https://github.com/jbvx8/CSEE5590/blob/master/Mobile/Lab3/Documentation/IMG_8612.PNG?raw=true)    
 
 ### Social Login
-
+User has ability to login into application using Facebook profile. After clicking Facebook Login user is redirected to Facebook login page.    
+![](https://github.com/jbvx8/CSEE5590/blob/master/Mobile/Lab3/Documentation/IMG_8607.PNG?raw=true)  
+![](https://github.com/jbvx8/CSEE5590/blob/master/Mobile/Lab3/Documentation/IMG_8608.PNG?raw=true)    
+![](https://github.com/jbvx8/CSEE5590/blob/master/Mobile/Lab3/Documentation/IMG_8609.PNG?raw=true)  
 ### Main Activity
 After login or registration, the user is brought to the main page. There are three options: Photo, News, or Log Out.<br>
 <img src="https://github.com/jbvx8/CSEE5590/blob/master/Mobile/Lab3/Documentation/Lab3_1.jpg?raw=true" width="250" height="auto"> <br><br>
@@ -35,6 +45,8 @@ Then the list of labels is shown, along where their probability scores:<br>
 The api correctly identifies the image as a laptop, with 98% confidence.  Pressing OK will return the user to the Main Page Activity.
 
 ### News Activity
-
+When News button is clicked on main page application perform API call to GuardianAPi which outputs latest news in listview. By parsing Json we are outputting title of the news and storing URLs.    
+![](https://github.com/jbvx8/CSEE5590/blob/master/Mobile/Lab3/Documentation/IMG_8611.JPG?raw=true)      
+![](https://github.com/jbvx8/CSEE5590/blob/master/Mobile/Lab3/Documentation/IMG_8610.PNG?raw=true)  
 
  
