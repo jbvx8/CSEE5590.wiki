@@ -42,4 +42,5 @@ When user click on “Add to shopping list” button product gets added to Fireb
 ![](https://github.com/jbvx8/CSEE5590/blob/master/Mobile/Lab4/Documentation/g2.JPG?raw=true)  
 **4. Shopping List**  
 Shopping list shows all items in database but reading all items from it and list is outputted in listview by using adapter. User can delete item from shopping list by long tapping on product name, item will be removed from shopping list and database.   
+![](https://github.com/jbvx8/CSEE5590/blob/master/Mobile/Lab4/Documentation/IMG_8745.PNG?raw=true)    
 
